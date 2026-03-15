@@ -1,0 +1,23 @@
+.rounded{
+border-radius:10px;
+border:3px solid black;
+}
+
+.circle{
+border-radius:50%;
+width:200px;
+height:200px;
+object-fit:cover;
+}
+
+img:hover{
+transform:scale(1.1);
+transition:0.3s;
+}
+
+.box{
+margin:20px;
+padding:20px;
+border:2px solid black;
+box-shadow:5px 5px 10px gray;
+}

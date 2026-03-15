@@ -1,0 +1,107 @@
+.external{
+color:purple;
+font-weight:bold;
+}
+
+/* Element Selector */
+p{
+color:blue;
+}
+
+/* Class Selector */
+.highlight{
+color:red;
+font-weight:bold;
+}
+
+/* ID Selector */
+#box{
+background-color:lightgray;
+padding:10px;
+}
+
+/* Universal Selector */
+*{
+font-family:Arial;
+}
+
+/* Attribute selector */
+input[type="text"]{
+border:2px solid blue;
+}
+
+/* Exact value */
+a[target="_blank"]{
+color:red;
+}
+
+/* Partial match */
+a[href*="google"]{
+font-weight:bold;
+}
+
+/* Descendant */
+div p{
+color:green;
+}
+
+/* Child */
+div > p{
+font-size:20px;
+}
+
+/* Adjacent sibling */
+h1 + p{
+color:orange;
+}
+
+/* General sibling */
+h1 ~ p{
+font-style:italic;
+}
+
+
+a:hover{
+color:red;
+}
+
+a:active{
+color:green;
+}
+
+input:focus{
+border:2px solid red;
+}
+
+input:disabled{
+background:gray;
+}
+
+li:first-child{
+color:blue;
+}
+
+
+p::first-letter{
+font-size:30px;
+color:red;
+}
+
+p::first-line{
+font-weight:bold;
+}
+
+h1::before{
+content:"★ ";
+color:gold;
+}
+
+h1::after{
+content:" ★";
+color:gold;
+}
+
+::selection{
+background:black;
+color:white;
+}
